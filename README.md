@@ -185,13 +185,3 @@ python manage.py test cms_recepapp
 - Developed the multi-step appointment booking wizard (patient → doctor → mode & slot → review & confirm).
 - Developed the appointments and billing screens, connected to the API using TanStack Query.
 
-Paste panna:
-
-GitHub-la README.md-ai open panni Edit (pencil) click pannunga.
-Ctrl + A pannitu, ellathayum delete pannunga.
-Mela irukkura block-kulla irukkara content-ai mattum paste pannunga. Mela, kizha irukkura 4 backticks lines-ai vittudunga.
-Commit pannunga.
-
-Idhula "My Contributions" heading ippo ## My Contributions nu irukku, atharku munnadi ethuvum fence illa. Atha anchor link work aagum.
-
-Commit pannitu "Preview" illa, repo main page-la link click pannunga. Preview tab-la anchor links work aagaadhu.
