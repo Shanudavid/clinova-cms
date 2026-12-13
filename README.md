@@ -16,6 +16,7 @@ A collaborative full-stack web application for running a small clinic: patient r
 4. [Application Screenshots](#application-screenshots)
 5. [Project Structure](#project-structure)
 6. [Installation and Setup](#installation-and-setup)
+7. [My Contributions](#my-contributions)
 
 
 ---
@@ -165,3 +166,21 @@ Open the URL printed by Vite (normally `http://localhost:5173`). Check `.env` so
 cd back-end/cms_proj
 python manage.py test cms_recepapp
 ```
+## 7. My Contributions
+
+**Role:** Full-stack developer – Receptionist module
+**Stack used:** React, TanStack Query, Django REST Framework, MySQL
+
+### Backend (`cms_recepapp`)
+- Designed and implemented REST APIs for patients, appointments, bills and payments.
+- Implemented patient registration with server-side validation, duplicate detection, automatic MRN generation and guardian details for minors.
+- Built appointment scheduling logic: slot generation, slot board, walk-in slot allocation and prior booking.
+- Implemented appointment lifecycle actions: check-in, no-show and cancellation.
+- Built billing and payment management: bill creation, partial and full payments (cash / card / UPI) and refunds.
+- Applied role-based access so only receptionist users can use these endpoints.
+
+### Frontend (`frontend-react`, reception pages)
+- Developed the patient directory and registration workflow with confirmation and MRN display.
+- Developed the multi-step appointment booking wizard (patient → doctor → mode & slot → review & confirm).
+- Developed the appointments and billing screens, connected to the API using TanStack Query.
+
