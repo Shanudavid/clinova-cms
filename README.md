@@ -1,4 +1,4 @@
-<img width="1908" height="1023" alt="Screenshot 2026-12-13 182234" src="https://github.com/user-attachments/assets/c7c4f839-c1d6-4414-8e16-f54325806b8d" /><img width="1900" height="1042" alt="Screenshot 2026-12-13 181643" src="https://github.com/user-attachments/assets/7855c260-6163-4b77-b625-bdee9501f68e" /># Clinova – Clinic Management System
+# Clinova – Clinic Management System
 
 A collaborative full-stack web application for running a small clinic: patient registration, appointment scheduling with token queues, billing and payments, plus doctor, pharmacy, laboratory and admin workflows.
 
@@ -67,23 +67,24 @@ Doctor, pharmacy, lab and admin features – see [Project Status](#project-statu
 
 **Reception dashboard**
 
-(drag dashboard image here)
+<img width="1908" height="1015" alt="Screenshot 2026-12-13 181713" src="https://github.com/user-attachments/assets/3d8d729e-3d99-4e8f-9efc-2ff132243eef" />
 
 **Patient registration**
 
-(drag registration form image here)
+<img width="1908" height="1041" alt="Screenshot 2026-12-13 182108" src="https://github.com/user-attachments/assets/0301ed26-d1d2-4b6c-84a9-515b12f9e6d9" />
 
 **Registration complete**
 
-(drag registration complete image here)
+<img width="1908" height="1020" alt="Screenshot 2026-12-13 182118" src="https://github.com/user-attachments/assets/7345eada-5bfb-4f89-be2d-498558315287" /><img width="1908" height="1041" alt="Screenshot 2026-12-13 182130" src="https://github.com/user-attachments/assets/e794dd17-e2e2-4fd2-9e1e-0bd2c4853b55" />
 
 **Slot selection**
 
-(drag slot selection image here)
+<img width="1908" height="1023" alt="Screenshot 2026-12-13 182159" src="https://github.com/user-attachments/assets/46f31273-0b27-4ad6-945f-067678d15457" />
+<img width="1908" height="1022" alt="Screenshot 2026-12-13 182222" src="https://github.com/user-attachments/assets/1cf2f304-47c8-4b1f-be65-e6a5b0811ebc" />
 
 **Booking confirmed**
+<img width="1908" height="1023" alt="Screenshot 2026-12-13 182234" src="https://github.com/user-attachments/assets/5744c506-7c5c-4a67-acb5-efd54405dc52" /><img width="1908" height="1030" alt="Screenshot 2026-12-13 182305" src="https://github.com/user-attachments/assets/64151dc8-925a-49f6-8901-8eab1526613c" />
 
-(drag booking confirmed image here)
 
 ## Project Structure
 ```
