@@ -44,10 +44,9 @@ The backend exposes a REST API (Django REST Framework, JWT authentication) and t
 - **Slot release after cancellation** – a cancelled (or no-show) appointment frees its doctor/date/time slot immediately; the slot is bookable again if the doctor is available and the time is still in the future. The cancelled appointment and its payment history are kept.
 - **Backend availability re-check** on every save path, with a per-doctor row lock, to prevent double booking.
 - **Check-in** (same day, fee must be paid), **no-show** (after a 15-minute grace period), **cancel with optional refund**.
-- **Billing**: invoices, partial/full payments (cash / card / UPI), bill cancellation with refund, audit log entries.
+- **Billing**: invoices,full payments (cash / card / UPI), audit log entries.
 
-### Other modules
-Doctor, pharmacy, lab and admin features – see [Project Status](#project-status-and-future-enhancements) for what is currently implemented in the React frontend.
+
 
 ## Technologies Used
 
@@ -167,7 +166,7 @@ cd back-end/cms_proj
 python manage.py test cms_recepapp
 ```
 ## 7. My Contributions
-
+```bash
 **Role:** Full-stack developer – Receptionist module
 **Stack used:** React, TanStack Query, Django REST Framework, MySQL
 
@@ -183,4 +182,5 @@ python manage.py test cms_recepapp
 - Developed the patient directory and registration workflow with confirmation and MRN display.
 - Developed the multi-step appointment booking wizard (patient → doctor → mode & slot → review & confirm).
 - Developed the appointments and billing screens, connected to the API using TanStack Query.
+```
 
