@@ -16,9 +16,7 @@ A collaborative full-stack web application for running a small clinic: patient r
 4. [Application Screenshots](#application-screenshots)
 5. [Project Structure](#project-structure)
 6. [Installation and Setup](#installation-and-setup)
-7. [My Contributions](#my-contributions)
-8. [Team Members](#team-members)
-9. [Project Status and Future Enhancements](#project-status-and-future-enhancements)
+
 
 ---
 
