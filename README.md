@@ -1,4 +1,4 @@
-# Clinova – Clinic Management System
+<img width="1908" height="1023" alt="Screenshot 2026-12-13 182234" src="https://github.com/user-attachments/assets/c7c4f839-c1d6-4414-8e16-f54325806b8d" /><img width="1900" height="1042" alt="Screenshot 2026-12-13 181643" src="https://github.com/user-attachments/assets/7855c260-6163-4b77-b625-bdee9501f68e" /># Clinova – Clinic Management System
 
 A collaborative full-stack web application for running a small clinic: patient registration, appointment scheduling with token queues, billing and payments, plus doctor, pharmacy, laboratory and admin workflows.
 
@@ -65,11 +65,12 @@ Screenshots live in [`docs/screenshots/`](docs/screenshots/). Use demo data only
 
 | Login | Reception dashboard |
 |-------|---------------------|
-| ![Login](docs/screenshots/login.png) | ![Dashboard](docs/screenshots/reception-dashboard.png) |
+| ![Login]("C:\Users\djs22\OneDrive\Pictures\Screenshots\Screenshot 2026-12-13 181643.png") | ![Dashboard]("C:\Users\djs22\OneDrive\Pictures\Screenshots\Screenshot 2026-12-13 181713.png") |
 
 | Patient registration | Appointment booking |
 |----------------------|---------------------|
-| ![Registration](docs/screenshots/patient-registration.png) | ![Booking](docs/screenshots/appointment-booking.png) |
+| ![Registration]("C:\Users\djs22\OneDrive\Pictures\Screenshots\Screenshot 2026-12-13 182108.png")("C:\Users\djs22\OneDrive\Pictures\Screenshots\Screenshot 2026-12-13 182118.png") | ![Booking]("C:\Users\djs22\OneDrive\Pictures\Screenshots\Screenshot 2026-12-13 182159.png")("C:\Users\djs22\OneDrive\Pictures\Screenshots\Screenshot 2026-12-13 182222.png") (<img width="1908" height="1023" alt="Screenshot 2026-12-13 182234" src="https://github.com/user-attachments/assets/9e2a9f22-2848-4a25-aa4f-e44ead4c96a5" />
+)("C:\Users\djs22\OneDrive\Pictures\Screenshots\Screenshot 2026-12-13 182305.png")|
 
 ## Project Structure
 ```
