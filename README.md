@@ -59,18 +59,31 @@ Doctor, pharmacy, lab and admin features – see [Project Status](#project-statu
 | Configuration | `python-decouple` (`.env` file) |
 | API style | REST / JSON |
 | Version control | Git and GitHub |
-
 ## Application Screenshots
-Screenshots live in [`docs/screenshots/`](docs/screenshots/). Use demo data only – no real patient information or credentials.
 
-| Login | Reception dashboard |
-|-------|---------------------|
-| ![Login]("C:\Users\djs22\OneDrive\Pictures\Screenshots\Screenshot 2026-12-13 181643.png") | ![Dashboard]("C:\Users\djs22\OneDrive\Pictures\Screenshots\Screenshot 2026-12-13 181713.png") |
+**Login**
 
-| Patient registration | Appointment booking |
-|----------------------|---------------------|
-| ![Registration]("C:\Users\djs22\OneDrive\Pictures\Screenshots\Screenshot 2026-12-13 182108.png")("C:\Users\djs22\OneDrive\Pictures\Screenshots\Screenshot 2026-12-13 182118.png") | ![Booking]("C:\Users\djs22\OneDrive\Pictures\Screenshots\Screenshot 2026-12-13 182159.png")("C:\Users\djs22\OneDrive\Pictures\Screenshots\Screenshot 2026-12-13 182222.png") (<img width="1908" height="1023" alt="Screenshot 2026-12-13 182234" src="https://github.com/user-attachments/assets/9e2a9f22-2848-4a25-aa4f-e44ead4c96a5" />
-)("C:\Users\djs22\OneDrive\Pictures\Screenshots\Screenshot 2026-12-13 182305.png")|
+<img width="1900" height="1042" alt="Screenshot 2026-12-13 181643" src="https://github.com/user-attachments/assets/3720f0da-b2d0-4997-aa2f-6b2021416d5d" />
+
+**Reception dashboard**
+
+(drag dashboard image here)
+
+**Patient registration**
+
+(drag registration form image here)
+
+**Registration complete**
+
+(drag registration complete image here)
+
+**Slot selection**
+
+(drag slot selection image here)
+
+**Booking confirmed**
+
+(drag booking confirmed image here)
 
 ## Project Structure
 ```
