@@ -165,9 +165,11 @@ Open the URL printed by Vite (normally `http://localhost:5173`). Check `.env` so
 cd back-end/cms_proj
 python manage.py test cms_recepapp
 ```
-## 7. My Contributions
-```bash
+
+## My Contributions
+
 **Role:** Full-stack developer – Receptionist module
+
 **Stack used:** React, TanStack Query, Django REST Framework, MySQL
 
 ### Backend (`cms_recepapp`)
@@ -175,12 +177,21 @@ python manage.py test cms_recepapp
 - Implemented patient registration with server-side validation, duplicate detection, automatic MRN generation and guardian details for minors.
 - Built appointment scheduling logic: slot generation, slot board, walk-in slot allocation and prior booking.
 - Implemented appointment lifecycle actions: check-in, no-show and cancellation.
-- Built billing and payment management: bill creation, partial and full payments (cash / card / UPI) and refunds.
+- Built billing and payment management: bill creation, payment collection (cash / card / UPI) and refunds.
 - Applied role-based access so only receptionist users can use these endpoints.
 
 ### Frontend (`frontend-react`, reception pages)
 - Developed the patient directory and registration workflow with confirmation and MRN display.
 - Developed the multi-step appointment booking wizard (patient → doctor → mode & slot → review & confirm).
 - Developed the appointments and billing screens, connected to the API using TanStack Query.
-```
 
+Paste panna:
+
+GitHub-la README.md-ai open panni Edit (pencil) click pannunga.
+Ctrl + A pannitu, ellathayum delete pannunga.
+Mela irukkura block-kulla irukkara content-ai mattum paste pannunga. Mela, kizha irukkura 4 backticks lines-ai vittudunga.
+Commit pannunga.
+
+Idhula "My Contributions" heading ippo ## My Contributions nu irukku, atharku munnadi ethuvum fence illa. Atha anchor link work aagum.
+
+Commit pannitu "Preview" illa, repo main page-la link click pannunga. Preview tab-la anchor links work aagaadhu.
